@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect, useRef, useState } from "react";
-import { PhotoSlot } from "@/components/Confirm";
+import { Bust } from "./Bust";
 import { Icon } from "@/components/Icon";
 import { type CrewMember, personVars } from "@/content/crew";
 import { useDesktop, useReducedMotion } from "@/lib/motion";
@@ -147,7 +147,7 @@ export function TrotroCall({ crew }: { crew: CrewMember[] }) {
                   </p>
                 )}
                 <div className="mt-8 grid gap-8 border-t-2 border-(--p) pt-8 md:grid-cols-[minmax(0,220px)_1fr] md:gap-12">
-                  <PhotoSlot label={`Photo of ${m.name}`} className="aspect-4/3 w-full rounded-2xl md:aspect-4/5" />
+                  <Bust m={m} sizes="(min-width: 768px) 220px, 90vw" className="aspect-4/3 w-full rounded-2xl md:aspect-4/5" />
                   <div>
                     <dl className="grid grid-cols-[auto_1fr] gap-x-8 gap-y-4 text-[15px]">
                       <dt className="label pt-0.5">Usually</dt>

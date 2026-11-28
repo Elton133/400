@@ -34,6 +34,8 @@ export type CrewMember = {
   bio: string;
   /** Photos in /public, e.g. "/crew/joyce/1.jpg". Empty slots show until they exist. */
   photos: string[];
+  /** Faceted portrait of the person (artwork), in /public/crew/<id>/bust.png. */
+  bust: string;
   /** Personal colour. Used only where the person is: names, avatars, stops, their 100. */
   color: string;
   /** Optional second colour (a highlight that pairs with `color`). */
@@ -74,6 +76,7 @@ export const crew: CrewMember[] = [
     ],
     bio: "Joyce works the outside of the product: partnerships, clients and pitches. She landed 400's first paid client, wrote the game plan for the Ministry of Transport visit and always opens the presentation. On the inside she does UI and frontend, and backend when a sprint needs it.",
     photos: [],
+    bust: "/crew/joyce/bust.png",
     color: "#141414", // CONFIRM: Joyce's colour is coming. Neutral until then.
     confirm: ["role wording", "nickname public?", "photos", "quote approval", "turkey or chicken", "colour"],
   },
@@ -111,6 +114,7 @@ export const crew: CrewMember[] = [
     links: [{ label: "lesliepaul.me", href: "https://lesliepaul.me" }],
     bio: "Leslie deploys everything. Founder of Trofficient, full-stack and DevOps, and the one who gets builds through the Play Store and TestFlight. Two mottos: forgiveness over permission, and tiny commits.",
     photos: [],
+    bust: "/crew/leslie/bust.png",
     color: "#34BB78",
     confirm: ["role wording", "photos", "quote approval", "turkey or chicken"],
   },
@@ -148,6 +152,7 @@ export const crew: CrewMember[] = [
     links: [{ label: "Portfolio", href: "https://bio-ten-nu.vercel.app" }],
     bio: "Elton designs and builds the parts people touch: frontend, product and system design, mostly in Expo and React Native. Co-founder of Beagine, designer of the UniCliq and 400 logos, and a mentor at the DesignPxd vibe-coding hackathon.",
     photos: [],
+    bust: "/crew/elton/bust.png",
     color: "#2F54FF", // CONFIRM: exact blue
     accent: "#CBFF36",
     confirm: ["role wording", "nickname public?", "photos", "quote approval", "turkey or chicken"],
@@ -185,6 +190,7 @@ export const crew: CrewMember[] = [
     links: [],
     bio: "Efo (Selorm to the chat) runs the database side, QA and bug-finding, and keeps client work on track. Efo also coined the house motto: ELK. Execute, Learn and Keep growing.",
     photos: [],
+    bust: "/crew/efo/bust.png",
     color: "#E5383B", // CONFIRM: exact red
     confirm: ["role wording", "photos", "portfolio link", "quote approval", "turkey or chicken"],
   },

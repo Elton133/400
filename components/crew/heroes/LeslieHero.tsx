@@ -1,7 +1,7 @@
 import { CatIcon, GitBranchIcon } from "@hugeicons/core-free-icons";
 import { Barlow, Bebas_Neue } from "next/font/google";
 import { Icon } from "@/components/Icon";
-import { type HeroProps, HeroTop } from "./shared";
+import { Bust, type HeroProps, HeroTop } from "./shared";
 
 // Leslie loves Bebas Neue + Barlow and black-and-white, edgy design, and
 // lives by "tiny commits". So his hero is set in exactly that, as a git log.
@@ -39,6 +39,7 @@ export function LeslieHero(props: HeroProps) {
 
         <div className="mt-12 grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:items-end">
           <div>
+            <Bust m={m} bare priority sizes="176px" className="mb-6 h-44 w-32 border-2 border-white bg-white/5 md:h-56 md:w-40" />
             <p className="flex items-center gap-3 text-[13px] font-semibold tracking-[0.3em] uppercase">
               <span className="h-px w-10 bg-white" /> God of backend
             </p>

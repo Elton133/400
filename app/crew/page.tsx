@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { PageShell } from "@/components/chrome/PageShell";
 import { TrotroCall } from "@/components/crew/TrotroCall";
 import { Icon } from "@/components/Icon";
+import { Bust } from "@/components/crew/Bust";
 import { PageHead } from "@/components/PageHead";
 import { crew, personVars } from "@/content/crew";
 
@@ -40,6 +41,7 @@ export default function CrewPage() {
             {crew.map((m) => (
               <li key={m.id} style={personVars(m)} className="grid gap-6 py-12 md:grid-cols-[minmax(0,320px)_1fr]">
                 <div>
+                  <Bust m={m} sizes="96px" className="mb-5 h-24 w-24 rounded-2xl" />
                   <Link href={`/crew/${m.id}`} className="display t-title flex items-center gap-4 hover:text-muted">
                     <span aria-hidden className="h-8 w-1.5 rounded-full bg-(--p)" />
                     {m.name}

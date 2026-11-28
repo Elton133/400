@@ -3,7 +3,7 @@
 import { Bug01Icon, FlashlightIcon, Restaurant01Icon } from "@hugeicons/core-free-icons";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/Icon";
-import { type HeroProps, HeroTop } from "./shared";
+import { Bust, type HeroProps, HeroTop } from "./shared";
 
 // Efo reads the chat "in the shadows", referees it, finds the bugs and always
 // asks about food. So the hero is dark: bring your own light.
@@ -91,6 +91,7 @@ export function EfoHero(props: HeroProps) {
           <p className="absolute top-[70%] left-[44%] flex items-center gap-2 font-mono text-[12px] tracking-[0.16em] text-amber uppercase md:text-[13px]">
             <Icon icon={Restaurant01Icon} size={16} /> Asks about food. Every time.
           </p>
+          <Bust m={m} bare sizes="176px" className="absolute top-[34%] left-[78%] h-28 w-28 -translate-x-1/2 md:h-40 md:w-40" />
           {BUGS.map((b, k) => (
             <button
               key={k}

@@ -21,7 +21,7 @@ import { CodePanel } from "./elton/CodePanel";
 import { COLLABORATORS, HISTORY, NICKNAMES, STICKERS, type Sticker } from "./elton/data";
 import { Present } from "./elton/Present";
 import { useInstruments } from "./elton/useInstruments";
-import { type HeroProps, HeroTop } from "./shared";
+import { Bust, type HeroProps, HeroTop } from "./shared";
 
 // Elton designs the things people touch, writes the frontend, designed the
 // 400 and UniCliq logos, mentors, and plays trumpet and sax. So this hero is
@@ -158,6 +158,7 @@ export function EltonHero(props: HeroProps) {
         <HeroTop {...props} />
 
         <div className="mt-10 flex flex-wrap items-end justify-between gap-4">
+          <Bust m={m} bare priority sizes="144px" className="h-28 w-28 flex-none rounded-2xl bg-white/5 md:h-36 md:w-36" />
           <p className="max-w-xl text-[17px] leading-relaxed text-white/70">
             Designer, frontend dev, trumpet and sax. This is a working file: drag things around, pick up the pen, flip to
             the code, or press play.

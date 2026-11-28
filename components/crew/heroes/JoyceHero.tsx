@@ -4,7 +4,7 @@ import { AirplaneTakeOff01Icon, ArrowUpRight01Icon, CrownIcon } from "@hugeicons
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/Icon";
-import { type HeroProps, HeroTop } from "./shared";
+import { Bust, type HeroProps, HeroTop } from "./shared";
 
 // Joyce: trainee pilot, Her Majesty, Chief Executive Fanfooler, always opens
 // the presentation. So: a royal boarding pass and a real reflex test.
@@ -46,6 +46,7 @@ export function JoyceHero(props: HeroProps) {
 
         <div className="mt-14 grid grid-cols-[minmax(0,1fr)] items-center gap-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
           <div>
+            <Bust m={m} bare priority sizes="176px" className="mb-6 h-36 w-36 rounded-3xl bg-amber/15 md:h-44 md:w-44" />
             <p className="flex items-center gap-2 font-mono text-[11px] tracking-[0.2em] text-amber uppercase">
               <Icon icon={CrownIcon} size={16} /> All hail the queen
             </p>
