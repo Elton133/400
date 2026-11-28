@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Bust } from "@/components/crew/Bust";
 import { crew, personVars } from "@/content/crew";
 
 const STEP_MS = 380;
@@ -68,7 +69,7 @@ export function NameLedger() {
               i < step ? "translate-x-0 opacity-100" : "-translate-x-3 opacity-0"
             }`}
           >
-            <span aria-hidden className="h-3 w-3 flex-none rounded-full bg-(--p)" />
+            <Bust m={m} sizes="40px" className="h-10 w-10 flex-none rounded-full" />
             <span className="font-sans text-[17px]">{m.name}</span>
             <span className="hidden truncate text-[12px] text-muted sm:inline">{m.role}</span>
             <span className="ml-auto text-[17px] tabular-nums">100</span>

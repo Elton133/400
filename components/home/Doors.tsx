@@ -1,5 +1,6 @@
 import { ArrowRight02Icon } from "@hugeicons/core-free-icons";
 import Link from "next/link";
+import { Bust } from "@/components/crew/Bust";
 import { Icon } from "@/components/Icon";
 import { crew } from "@/content/crew";
 import { visibleProjects } from "@/content/projects";
@@ -34,7 +35,7 @@ export function Doors() {
                   {d.href === "/crew" && (
                     <span aria-hidden className="flex -space-x-1.5">
                       {crew.map((m) => (
-                        <span key={m.id} className="h-4 w-4 rounded-full ring-2 ring-bg" style={{ background: m.color }} />
+                        <Bust key={m.id} m={m} sizes="40px" className="h-10 w-10 rounded-full ring-2 ring-bg" />
                       ))}
                     </span>
                   )}

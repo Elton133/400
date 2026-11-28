@@ -2,6 +2,8 @@ import { ArrowLeft02Icon } from "@hugeicons/core-free-icons";
 import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import type { CrewMember } from "@/content/crew";
+import { Bust } from "../Bust";
+export { Bust };
 
 export type HeroProps = { m: CrewMember; index: number; total: number };
 
